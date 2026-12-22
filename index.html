@@ -9,17 +9,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
 
     <title>FC BARCELONA Central | Home</title>
 </head>
 <body>
 
     <header>
-        <h1>FC BARCELONA Central</h1>
+        <img src="images/barcelona-central-logo.svg" alt="Barcelona FC Central logo">
+<h1>Barcelona FC Central</h1>
 
         <p>More than a Club</p>
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
                 <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="History.html">History</a></li>
@@ -28,7 +29,7 @@
         </nav>
     </header>
     
-    <main>
+    <main class="home-page">
 
         <section>
             <h2>Welcome to Barcelona FC Central</h2>
@@ -68,7 +69,8 @@
         <section>
             <h2>Major Achievements</h2>
 
-            <table border="1">
+            <div class="table-wrap">
+                <table>
                 <caption>Selected domestic and European titles</caption>
                 <thead>
                     <tr>
@@ -90,7 +92,8 @@
                         <td>32 domestic cups</td>
                     </tr>
                 </tbody>
-            </table>
+                </table>
+            </div>
         </section>
         <section>
             <h2>Join Our Fan Community</h2>
@@ -128,10 +131,6 @@
 
     </main>
 
-    <br>
-
-    <hr>
-    
     <footer>
         <p>&copy; 2026 Barcelona FC Central. All rights reserved.</p>
 

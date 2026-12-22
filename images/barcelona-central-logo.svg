@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+<title id="title">Barcelona FC Central crest</title><desc id="desc">Original football fan-site crest with a football, Barcelona colors and gold lettering.</desc>
+<defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe17a"/><stop offset=".5" stop-color="#f6b900"/><stop offset="1" stop-color="#c98200"/></linearGradient><linearGradient id="navy" x2="0" y2="1"><stop stop-color="#183d75"/><stop offset="1" stop-color="#07152f"/></linearGradient><clipPath id="shield"><path d="M55 95 210 25 365 95 350 305 210 395 70 305Z"/></clipPath></defs>
+<path d="M55 95 210 25 365 95 350 305 210 395 70 305Z" fill="url(#navy)" stroke="url(#gold)" stroke-width="10"/>
+<g clip-path="url(#shield)" opacity=".98"><path d="M70 55h40v300H70zm80-25h40v360h-40zm80 0h40v360h-40zm80 25h40v300h-40z" fill="#a50044"/><path d="M110 40h40v330h-40zm80-20h40v380h-40zm80 20h40v330h-40z" fill="#123f7a"/></g>
+<circle cx="210" cy="142" r="73" fill="#07152f" stroke="url(#gold)" stroke-width="7"/>
+<circle cx="210" cy="142" r="62" fill="#f4f5f8" stroke="#10213a" stroke-width="5"/>
+<path d="m210 83 25 18-9 29h-32l-9-29zm-58 41 26-8 19 22-12 29-30 1-16-25zm116 0-26-8-19 22 12 29 30 1 16-25zm-89 63 20-19h22l20 19-8 30h-46z" fill="#10213a" stroke="#10213a" stroke-width="4"/>
+<path d="M90 216Q210 190 330 216L322 281Q210 310 98 281Z" fill="url(#navy)" stroke="url(#gold)" stroke-width="7"/>
+<text x="210" y="245" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="900" text-anchor="middle" letter-spacing="1">BARCELONA FC</text>
+<text x="210" y="275" fill="#ffc21a" font-family="Arial,sans-serif" font-size="30" font-weight="900" text-anchor="middle" letter-spacing="4">CENTRAL</text>
+<path d="M105 290Q210 275 315 290L300 322Q210 342 120 322Z" fill="#a50044" stroke="url(#gold)" stroke-width="5"/>
+<text x="210" y="312" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="2">MORE THAN A CLUB</text>
+<path d="m210 337 8 16 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="url(#gold)"/>
+</svg>
