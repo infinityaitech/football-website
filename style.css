@@ -1,19 +1,6 @@
-:root {
-    --brand: #a50044;
-    --brand-dark: #7d0033;
-    --blue: #004d98;
-    --dark: #10213a;
-    --light: #f6f7fb;
-    --white: #ffffff;
-    --text: #243044;
-    --muted: #667085;
-    --border: #d9deea;
-    --radius: 12px;
-}
+/* Shared styles for Home, History and Players */
 
-*,
-*::before,
-*::after {
+* {
     box-sizing: border-box;
 }
 
@@ -22,8 +9,8 @@ body {
     font-family: "Poppins", Arial, Helvetica, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    color: var(--text);
-    background-color: var(--light);
+    color: #243044;
+    background-color: #f6f7fb;
 }
 
 img {
@@ -33,24 +20,22 @@ img {
 }
 
 header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.25rem;
-    padding: 0.75rem 1rem;
-    color: var(--white);
-    background: var(--dark);
-    border-bottom: 4px solid var(--brand);
+    padding: 1rem;
+    color: #ffffff;
+    background-color: #10213a;
+    border-bottom: 4px solid #a50044;
     box-shadow: 0 4px 12px rgba(16, 33, 58, 0.18);
 }
 
 header h1 {
     margin: 0;
+    color: #ffffff;
     font-family: "Montserrat", Georgia, serif;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     text-align: center;
     letter-spacing: 1px;
 }
@@ -69,33 +54,23 @@ nav ul {
     flex-wrap: wrap;
     justify-content: center;
     gap: 0.5rem;
-    margin: 0.35rem 0 0;
+    margin: 0.5rem 0 0;
     padding: 0;
     list-style: none;
 }
 
 nav a {
     display: inline-block;
-    padding: 0.45rem 0.75rem;
-    color: var(--white);
+    padding: 0.5rem 0.8rem;
+    color: #ffffff;
     text-decoration: none;
-    border-radius: 999px;
-    transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
 nav a:hover,
 nav a:focus,
 nav a[aria-current="page"] {
-    background: var(--brand);
-}
-
-nav a:focus,
-.btn:focus,
-button:focus,
-input:focus,
-textarea:focus,
-a:focus {
-    outline: 3px solid #f5b6ce;
+    color: #ffffff;
+    background-color: #a50044;
 }
 
 main {
@@ -108,16 +83,15 @@ main {
 section {
     margin-bottom: 1.5rem;
     padding: 1.25rem;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    background-color: #ffffff;
+    border: 1px solid #d9deea;
     box-shadow: 0 4px 12px rgba(16, 33, 58, 0.08);
 }
 
 h1,
 h2,
 h3 {
-    color: var(--dark);
+    color: #10213a;
 }
 
 h2 {
@@ -133,39 +107,36 @@ p {
 }
 
 a {
-    color: var(--blue);
+    color: #004d98;
 }
 
 a:hover {
-    color: var(--brand);
+    color: #a50044;
 }
 
 figure {
     margin: 1rem 0;
-    overflow: hidden;
-    background: var(--light);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    background-color: #f6f7fb;
+    border: 1px solid #d9deea;
+    box-shadow: 0 4px 12px rgba(16, 33, 58, 0.08);
 }
 
 figure img {
     width: 100%;
-    border-radius: var(--radius) var(--radius) 0 0;
-    box-shadow: 0 8px 20px rgba(16, 33, 58, 0.12);
 }
 
 figcaption {
     padding: 0.75rem 1rem;
-    color: var(--muted);
+    color: #667085;
     font-size: 0.875rem;
     text-align: center;
 }
 
 section > img {
     width: 100%;
-    margin: 1rem 0;
-    border: 4px solid var(--white);
-    border-radius: var(--radius);
+    max-width: 850px;
+    margin: 1rem auto;
+    border: 4px solid #ffffff;
     box-shadow: 0 8px 20px rgba(16, 33, 58, 0.16);
 }
 
@@ -180,7 +151,7 @@ main ol li {
 }
 
 ol {
-    border-left: 3px solid var(--brand);
+    border-left: 3px solid #a50044;
 }
 
 ol li {
@@ -193,14 +164,14 @@ ol li {
 
 table {
     width: 100%;
-    border: 1px solid var(--border);
+    border: 1px solid black;
     border-collapse: collapse;
-    background: var(--white);
+    background-color: #ffffff;
 }
 
 caption {
     padding: 0.75rem;
-    color: var(--muted);
+    color: #667085;
     font-weight: 600;
     text-align: left;
 }
@@ -208,28 +179,26 @@ caption {
 th,
 td {
     padding: 0.75rem;
-    border: 1px solid var(--border);
+    border: 1px solid black;
     text-align: left;
 }
 
-thead th,
-thead tr:first-child th {
-    color: var(--white);
-    background: var(--dark);
+thead th {
+    color: #ffffff;
+    background-color: #10213a;
 }
 
 tbody tr:nth-child(even) {
-    background: #f2f4f8;
+    background-color: #f2f4f8;
 }
 
 tbody tr:hover {
-    background: #fdeaf2;
+    background-color: #fdeaf2;
 }
 
 fieldset {
     padding: 1rem;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border: 1px solid #d9deea;
 }
 
 label {
@@ -250,38 +219,36 @@ textarea {
     width: 100%;
     max-width: 600px;
     padding: 0.65rem 0.75rem;
-    color: var(--text);
-    background: var(--white);
+    color: #243044;
+    background-color: #ffffff;
     border: 1px solid #b7bfd0;
-    border-radius: 8px;
 }
 
-button,
-.btn {
+input:focus,
+textarea:focus {
+    border: 2px solid #004d98;
+}
+
+button {
     display: inline-block;
     padding: 0.7rem 1.25rem;
-    color: var(--white);
-    background: var(--brand);
-    border: 0;
-    border-radius: 8px;
-    text-decoration: none;
+    color: #ffffff;
+    background-color: #a50044;
+    border: 1px solid #a50044;
     cursor: pointer;
-    transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
 button:hover,
-button:focus,
-.btn:hover,
-.btn:focus {
-    background: var(--brand-dark);
-    transform: translateY(-2px);
+button:focus {
+    color: #ffffff;
+    background-color: #7d0033;
 }
 
 footer {
     margin-top: 1rem;
     padding: 1.25rem 1rem;
-    color: var(--white);
-    background: var(--dark);
+    color: #ffffff;
+    background-color: #10213a;
     text-align: center;
 }
 
@@ -289,6 +256,7 @@ footer p {
     margin: 0;
 }
 
+/* Tablet layout */
 @media (min-width: 768px) {
     header {
         flex-direction: row;
@@ -315,28 +283,23 @@ footer p {
     }
 }
 
+/* Desktop layout */
 @media (min-width: 992px) {
-    main {
+    .home-page,
+    .history-page {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
     }
 
-    main section {
+    .home-page section,
+    .history-page section {
         margin-bottom: 0;
     }
 
-    main section:first-child,
-    main section:nth-of-type(3),
-    main section:nth-of-type(5) {
+    .home-page section:first-child,
+    .home-page section:last-child,
+    .history-page section:first-child {
         grid-column: 1 / -1;
     }
-
-    section > img,
-    figure {
-        max-width: 850px;
-        margin-right: auto;
-        margin-left: auto;
-    }
 }
-
