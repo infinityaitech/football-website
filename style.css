@@ -19,6 +19,17 @@ img {
     height: auto;
 }
 
+header::before {
+    content: "";
+    display: block;
+    width: 112px;
+    height: 112px;
+    background-image: url("images/barcelona-central-logo.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
 header {
     display: flex;
     flex-direction: column;
